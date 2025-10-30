@@ -1,0 +1,788 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+      font-family:"roboto", slab;}
+   
+a{
+    text-decoration: none;
+}
+
+header .logo{
+    padding: 10px;
+    margin: 5px;
+}
+.logo h1{
+    color: red;
+    font-size: 26px;
+}
+.logo span {
+    color: blue;
+    font-size: 26px;
+}
+.logo i{
+    font-size: 36px;
+
+}
+.logo{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.menubar li {
+    display: inline-block;
+    padding: 10px;
+
+    color: aquamarine;
+    
+}
+.menubar li:hover{
+    background-color: bisque;
+}
+.menubar .superdown{
+    position: relative;
+}
+.menubar .superdown:hover .dropdown{
+    display: block ;
+    z-index: 2;
+}
+.menubar  ol li{
+   color: #fff !important;
+}
+.mobiletoggle{
+    display: none;
+}
+.menubar .dropdown{
+    position: absolute;
+     display: none;
+
+}
+.menubar .dropdown li{
+    display: block;
+    background-color: rgb(123, 68, 42);
+    margin: 10px 0;
+}
+.dropdown li {
+    background-color: rgb(174, 139, 26);
+    width: 130px;
+    margin: 130px;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+
+header{
+display: flex;
+justify-content: space-around;
+align-items: center;
+background-color: black;
+color: antiquewhite;
+}
+.herocontent h1 {
+    color: white;
+}
+.herocontent p{
+    color: aliceblue;
+}
+.hero {
+    background-image:url(assets/pexels-pixabay-33109.jpg) ;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-position: center; */
+      display: flex;  
+    justify-content: center;
+     align-items: center; 
+    position: relative;
+    z-index: 1; 
+}
+.dec{
+    position: absolute;
+    height: 750px;
+    width: 100%;
+}
+.hero .herocontent{
+    width: 600px;
+    text-align: center;
+    padding: 10 px;
+    margin: 10px;
+    color: rgb(28, 13, 79);
+
+}
+.herocontent h1{
+    font-size: 36px;
+    font-weight: 900;
+    padding: 10px;
+}
+
+.herocontent p{
+    padding: 10px;
+}
+ .bttn { 
+    padding: 1px 1px;
+    font-size: 14px;
+    /* font-weight: 500;
+    border-radius: 10px;
+    border: none;
+     margin: 1px 1px;   */
+    /* display: block; */
+    
+ } 
+.bttn :hover{
+    background-color: bisque;
+
+}
+ .content h3 p{
+  display: flex;
+   
+} 
+.learnpart {
+  display: inline-block;
+  margin-left: 100px;
+}
+.learnpart .content{
+    margin: 10px;
+    padding: 10px;
+    width: 500px;
+}
+.smallbox{
+    background-color: aqua;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    width: 500px;
+}
+
+.team{
+   background-color: aqua;
+   padding: 25px;
+   border-radius: 8px;
+}
+
+.buttongrp{
+    background-color: bisque;
+    padding: 50px;
+    justify-content: center;
+    border-radius: 8px;}
+    .buttongrp button{
+padding: 10px;
+    align-items: center;
+margin: 50px;
+
+font-weight: bold;
+    }
+    
+.project li{
+    
+}
+.Am{
+    background-color: rgb(146, 17, 131);
+   color: antiquewhite;
+}
+.leader{
+    display: flex;
+}
+.circle img {
+    width:150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.circle{
+     background: rgb(98, 21, 242);
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    box-shadow: 0px 0px 15px 10px #bdaca3;
+    margin: 10px;
+}
+.circle .innercircle {
+    background: rgb(19, 219, 226);
+    width: 250px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.template img{
+width: 600px;
+margin: 50px;
+border-radius: 20px;
+position: relative;
+z-index: 1;
+}
+.Am{
+    border: 1px solid;
+    width: 350px;
+    border-radius: 10px;
+    padding: 10px;
+    position: absolute;
+    z-index: 2;
+    top: 300px;
+    left: 10px;
+    margin: 10px;
+    height: 130px;
+}
+.launch{
+    position: relative;
+    background-color: rgb(244, 165, 213);
+    display: flex;
+}
+.Am{
+   position: absolute;
+}
+
+
+.names{
+    border: 2px solid #482c6f;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 350px;
+    background-color: aqua;
+    color: blueviolet;
+    position: absolute;
+    z-index: 2;
+}
+
+
+
+.training{
+    background-color: aquamarine;
+    display: block;
+    padding: 25px;
+}
+.form{
+    background-color: beige;
+    border-radius: 10px;
+    padding: 50px;
+    margin: 10px;
+    display: flex; 
+}
+.ttt{
+    padding: 25px;
+    margin: 25px;
+}
+.sign{
+    display: flex;
+    background-color: aquamarine;
+    padding: 10px;
+    height: 500px;
+    
+}
+  ul li{
+    list-style-type: square;
+}
+
+.training{
+
+    padding: 50px;
+}
+.avv{
+    background-color: navy;
+    color: aliceblue;
+}
+.mapp{
+
+}
+.infoo button{
+
+}
+/* @media  (min-width: 320px) and (max-width: 480px) {
+  
+  .hero {
+    
+    height: 70vh;
+    background-position: center;
+  }
+
+  .hero .herocontent {
+    width: 90%;
+    padding: 5px;
+    margin: 5px;
+  }
+
+  .herocontent h1 {
+    font-size: 22px;
+  }
+
+  .herocontent p {
+    font-size: 14px;
+  }
+
+  .bttn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .learnpart {
+    margin-left: 0;
+    display: block;
+    text-align: center;
+  }
+
+  .learnpart .content {
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+  }
+
+  .smallbox {
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+  }
+
+  .content h3 p {
+    flex-direction: column;
+    text-align: center;
+  }
+}  */
+  
+/* @media (max-width: 480px) {
+  
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .logo {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .logo h1,
+  .logo span {
+    font-size: 20px;
+  }
+
+
+  .mobiletoggle {
+    display: block;
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+  }
+
+  .menubar {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #000;
+  }
+
+  .menubar li {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #333;
+  }
+
+  
+  .hero {
+    flex-direction: column;
+    height: auto;
+    padding: 40px 20px;
+    background-size: cover;
+  }
+
+  .herocontent {
+    width: 100%;
+    text-align: center;
+  }
+
+  .herocontent h1 {
+    font-size: 24px;
+  }
+
+  .herocontent p {
+    font-size: 14px;
+  }
+
+  .bttn {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+ 
+  .learnpart {
+    margin: 0;
+    width: 100%;
+  }
+
+  .learnpart .content,
+  .smallbox {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  
+  .leader {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .circle {
+    width: 200px;
+    height: 200px;
+    margin: 10px 0;
+  }
+
+  .circle img {
+    width: 100px;
+    height: 100px;
+  }
+
+  
+  .template img {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .Am,
+  .names {
+    position: static;
+    width: 100%;
+    margin: 10px auto;
+  }
+
+  .launch {
+    flex-direction: column;
+  }
+
+ 
+  .form {
+    flex-direction: column;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .ttt {
+    margin: 10px;
+  }
+
+  .training {
+    padding: 20px;
+  }
+
+  .sign {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+ 
+  .buttongrp {
+    padding: 20px;
+  }
+
+  .buttongrp button {
+    margin: 10px 0;
+  }
+}   */
+/* ==========================
+   📱 MOBILE VIEW 
+   (min-width: 320px and max-width: 480px)
+   ========================== */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+
+  /* ---------- GENERAL ---------- */
+  body {
+    margin: 0;
+    padding: 0 10px;
+    font-size: 14px;
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 22px;
+    text-align: center;
+    width: 100%;
+  }
+
+  p {
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+    width: 100%;
+  }
+
+  button, a button {
+    width: 100%;
+    margin: 8px 0;
+    font-size: 14px;
+    padding: 10px;
+    width: 100%;
+  }
+
+  /* ---------- HEADER ---------- */
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+    width: 150%;
+  }
+
+  .logo h1 {
+    font-size: 22px;
+    
+  }
+
+   /* .mobiletoggle {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+    color: #333;
+    
+  }  */
+
+  .menubar ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    padding: 10px 0;
+    width: 150%;
+  }
+
+  .menubar ul li {
+    padding: 10px 0;
+    text-align: center;
+    width: 150%;
+  }
+
+  .superdown .dropdown {
+    position: static;
+    display: block;
+    text-align: center;
+    width: 150%;
+  }
+
+  /* ---------- HERO SECTION ---------- */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px 10px;
+    width: 150%;
+  }
+
+  .herocontent h1 {
+    font-size: 24px;
+width: 100%;
+  }
+
+  .herocontent p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    width: 100%;
+  }
+
+  .hero button {
+    width: 100%;
+    margin-bottom: 10px;
+    width: 100%;
+  }
+
+  /* ---------- LEARN SECTION ---------- */
+  .learn {
+    padding: 20px 10px;
+    width: 100%;
+  }
+
+  .learner h1 {
+    font-size: 20px;
+    width: 100%;
+  }
+
+  .learner p {
+    font-size: 13px;
+    width: 100%;
+  }
+
+  .learnpart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .learnpart .icon {
+    font-size: 36px;
+    margin-bottom: 8px;
+    width: 100%;
+  }
+
+  .learnpart .content h3 {
+    font-size: 18px;
+    width: 100%;
+  }
+
+  .learnpart .content p {
+    font-size: 13px;
+    width: 100%;
+  }
+
+  .smallbox {
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .buttongrp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .buttongrp button {
+    width: 100%;
+    margin-bottom: 10px;
+    width: 100%;
+  }
+
+  /* ---------- LAUNCH SECTION ---------- */
+  .launch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .template img {
+    width: 100%;
+    height: auto;
+  }
+
+  .project {
+    padding: 10px;
+    text-align: center;
+  }
+
+  .project h1 {
+    font-size: 20px;
+  }
+
+  .project ol {
+    padding-left: 20px;
+  }
+
+  .iconn {
+    font-size: 20px;
+    margin-right: 5px;
+  }
+
+  /* ---------- TEAM / LEADER SECTION ---------- */
+  .leader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .circle {
+    width: 80%;
+    margin-bottom: 25px;
+  }
+
+  .innercircle img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+  }
+
+  .names h3 {
+    font-size: 16px;
+  }
+
+  .names h4 {
+    font-size: 13px;
+  }
+
+  /* ---------- SIGNUP SECTION ---------- */
+  .sign {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 10px;
+  }
+
+  .training h1 {
+    font-size: 20px;
+  }
+
+  .training p {
+    font-size: 13px;
+  }
+
+  .form {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .form h1 {
+    font-size: 20px;
+  }
+
+  .form input,
+  .form button {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  /* ---------- ADDRESS & MAP SECTION ---------- */
+  .avv {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .address {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .address h1 {
+    font-size: 18px;
+  }
+
+  .map iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+  }
+
+  /* ---------- FOOTER / LINKS ---------- */
+  .listt ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  .listt ul li {
+    margin-bottom: 5px;
+  }
+
+.infoo button{
+  width: 50%;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+}
